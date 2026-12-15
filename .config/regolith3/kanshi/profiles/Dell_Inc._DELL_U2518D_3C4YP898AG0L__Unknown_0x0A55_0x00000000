@@ -1,0 +1,4 @@
+profile {
+	output "Unknown 0x0A55 0x00000000" mode 2560x1440@240.003Hz position 2560,0 transform normal scale 1
+	output "Dell Inc. DELL U2518D 3C4YP898AG0L" mode 2560x1440@59.951Hz position 0,0 transform normal scale 1
+}

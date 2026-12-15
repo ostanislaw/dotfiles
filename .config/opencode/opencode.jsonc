@@ -1,0 +1,42 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "plan",
+  "disabled_providers": [
+    "opencode"
+  ],
+  "plugins": [],
+  "experimental": { "todo": true },
+  "mcp": {
+    "servers": {
+      "elektra": {
+        "type": "remote",
+        "url": "https://mcp.atlassian.com/v2/mcp",
+        "disabled": false
+      },
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+        }
+      }
+    }
+  },
+  "agents": {
+    "plan": {
+      "model": "github-copilot/claude-fable-5.2#high"
+    },
+    "build": {
+      //"model": "github-copilot/claude-fable-5.2#medium"
+      "model": "github-copilot/claude-opus-5.5#high"
+    },
+    "general": {
+      "model": "github-copilot/claude-opus-5.5#medium"
+    },
+    "explore": {
+      "mode": "subagent",
+      "model": "github-copilot/claude-haiku-5.5#max"
+    }
+  }
+}

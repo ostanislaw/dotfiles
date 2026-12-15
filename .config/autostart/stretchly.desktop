@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=stretchly
+Comment=stretchly startup script
+Exec=/opt/Stretchly/stretchly 
+StartupNotify=false
+Terminal=false
