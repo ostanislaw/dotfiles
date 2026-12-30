@@ -6,6 +6,9 @@
   ],
   "plugins": [],
   "experimental": { "todo": true },
+  "compaction": {
+    "keep": { "tokens": 50000 }
+  },
   "mcp": {
     "servers": {
       "elektra": {
@@ -25,18 +28,24 @@
   },
   "agents": {
     "plan": {
-      "model": "github-copilot/claude-fable-5.2#high"
+      //"model": "github-copilot/claude-fable-5.2#medium"
+      "model": "github-copilot/claude-opus-5.6#medium"
     },
     "build": {
       //"model": "github-copilot/claude-fable-5.2#medium"
-      "model": "github-copilot/claude-opus-5.5#high"
+      "model": "github-copilot/claude-opus-5.6#medium"
     },
     "general": {
-      "model": "github-copilot/claude-opus-5.5#medium"
+      //"model": "github-copilot/claude-fable-5.2#medium"
+      "model": "github-copilot/claude-opus-5.6#medium"
     },
     "explore": {
       "mode": "subagent",
-      "model": "github-copilot/claude-haiku-5.5#max"
+      "model": "github-copilot/claude-haiku-5.5#medium"
+    },
+    "title": {
+      "model": "github-copilot/gpt-6-luna#medium"
     }
-  }
+  },
+  "shell": "fish"
 }

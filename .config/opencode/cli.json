@@ -5,16 +5,23 @@
     "mode": "system"
   },
   "diffs": {
-    "wrap": "word"
+    "wrap": "word",
+    "view": "auto"
   },
   "session": {
     "sidebar": "auto",
-    "scrollbar": true,
-    "thinking": "hide",
-    "new_location": "launch"
+    "scrollbar": false,
+    "thinking": "show",
+    "new_location": "launch",
+    "verbosity": "low",
+    "grouping": "auto",
+    "markdown": "rendered"
   },
   "tabs": {
-    "scope": "global"
+    "scope": "global",
+    "indicators": "numbers",
+    "layout": "horizontal",
+    "mode": "auto"
   },
   "animations": true,
   "keybinds": {
@@ -23,6 +30,23 @@
   },
   "highlights": true,
   "attention": {
-    "sound": true
+    "sound": true,
+    "volume": 0.9999999999999999,
+    "notifications": true
+  },
+  "prompt": {
+    "paste": "full"
+  },
+  "terminal": {
+    "copy": "both",
+    "title": true
+  },
+  "debug": {
+    "devtools": false,
+    "turn_tokens": false,
+    "timing": false
+  },
+  "experimental": {
+    "client-mcp": false
   }
 }
