@@ -121,3 +121,9 @@ export PATH=/home/u638526/.opencode/bin:$PATH
 
 # Pi
 export PATH="/home/u638526/.local/share/pi-node/node-v22.23.1-linux-x64/bin:$PATH"
+
+# Secrets, kept out of the dotfiles repo
+[ -f ~/.bashrc.secrets ] && . ~/.bashrc.secrets
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
